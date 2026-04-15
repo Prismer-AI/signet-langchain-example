@@ -1,0 +1,3 @@
+signet-auth>=0.9.0
+langchain>=0.3
+langchain-openai>=0.3
